@@ -1,0 +1,159 @@
+/* Custom theme variables */
+:root {
+  --bg: #0b0b0f;
+  --accent: #a855f7;
+}
+
+/* Utility overrides */
+.bg-bg {
+  background-color: var(--bg);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+/* Buttons */
+.btn-primary {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--accent);
+  color: #000;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  transition: opacity 0.3s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.8;
+}
+
+.btn-outline {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #6b7280;
+  border-radius: 0.75rem;
+  transition: border 0.3s ease;
+}
+
+.btn-outline:hover {
+  border-color: var(--accent);
+}
+
+/* Section styles */
+.section-title {
+  font-size: 1.875rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.section-text {
+  color: #9ca3af;
+  line-height: 1.7;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #374151;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: border 0.3s ease;
+}
+
+.hover-accent:hover {
+  border-color: var(--accent);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.card-project-title {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  color: #9ca3af;
+  margin-bottom: 1rem;
+}
+
+.card-tech {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+}
+
+.card-link {
+  color: var(--accent);
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+/* Lists */
+.card-list {
+  color: #9ca3af;
+  list-style: disc;
+  padding-left: 1rem;
+}
+
+/* Footer */
+.footer-link:hover {
+  color: var(--accent);
+}
+
+/* Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Education section */
+.edu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+}
+
+.edu-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #e5e7eb;
+}
+
+.edu-meta {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+/* Contact form inputs */
+.contact-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: #0f0f14;
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+  color: #e5e7eb;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* Status message */
+#form-status.success {
+  color: #22c55e;
+}
+
+#form-status.error {
+  color: #ef4444;
+}
